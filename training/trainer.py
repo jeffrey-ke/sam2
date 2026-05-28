@@ -53,8 +53,7 @@ from training.utils.train_utils import (
     setup_distributed_backend,
 )
 
-
-CORE_LOSS_KEY = "core_loss"
+from training.constants import CORE_LOSS_KEY
 
 
 def unwrap_ddp_if_wrapped(model):
